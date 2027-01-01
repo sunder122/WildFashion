@@ -1,6 +1,6 @@
 # Wild Fashion - E-commerce Application
 
-<img width="1319" height="738" alt="{7CF9EDB8-F3EF-48B8-A01D-B23D9E4A7A84}" src="https://github.com/user-attachments/assets/ad351357-070a-48e1-a482-5e1f678ba743" />
+
 Wild Fashion is a front-end e-commerce web application for fashion shopping, built with React.js and Redux.
 
 ## Tech Stack
